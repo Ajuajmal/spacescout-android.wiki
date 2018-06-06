@@ -11,7 +11,7 @@ This is a working guide to get Android Studio up and runnning on Ubuntu. Android
 * [Install Intel's KVM for Better AVD Performance](#install-intels-kvm-for-better-avd-performance)
 
 ## Install Java
-1. Android Studio requires JRE 6 and Oracle JDK 7 (not OpenJDK) to function properly. Absence of JRE 6 will prevent it from starting. Absence of Oracle JDK 7 will prompt stability warnings.
+1. Android Studio requires JAVA.SO we need to setup it first.
 
 2. Check the version(s) of Java you have.
 
@@ -22,8 +22,8 @@ This is a working guide to get Android Studio up and runnning on Ubuntu. Android
     If the result contains these:
 
     ```
-    java-1.6.0-openjdk-amd64 1061 /usr/lib/jvm/java-1.6.0-openjdk-amd64
-    java-7-oracle 1072 /usr/lib/jvm/java-7-oracle
+java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64
+java-8-oracle                  1081       /usr/lib/jvm/java-8-oracle
     ```
 
     you have what you need and you can skip to the next section. Else, continue to install Java
@@ -34,22 +34,21 @@ This is a working guide to get Android Studio up and runnning on Ubuntu. Android
     sudo apt-get update
     ```
 
-4. Install JDK 6.
+
+4. Install Oracle JDK 8. The Oracle JDK is the official JDK; however, it is no longer provided by Oracle as a default installation for Ubuntu.
 
     ```
-    sudo apt-get install openjdk-6-jdk-headless
-    ```
-
-5. Install Oracle JDK 7. The Oracle JDK is the official JDK; however, it is no longer provided by Oracle as a default installation for Ubuntu.
-
-    ```
-    sudo apt-get install python-software-properties
     sudo add-apt-repository ppa:webupd8team/java
     sudo apt-get update
-    sudo apt-get install oracle-java7-installer
+    sudo apt-get install oracle-java8-installer
     ```
 
-6. Check that you have everything with
+5.To set Oracle JDK8 as default, install the "oracle-java8-set-default" package.
+    ```
+    sudo apt install oracle-java8-set-default
+    ```
+
+5. Check that you have everything with
 
     ```
     update-java-alternatives -l
@@ -58,8 +57,9 @@ This is a working guide to get Android Studio up and runnning on Ubuntu. Android
     and you should see at least:
 
     ```
-    java-1.6.0-openjdk-amd64 1061 /usr/lib/jvm/java-1.6.0-openjdk-amd64
-    java-7-oracle 1072 /usr/lib/jvm/java-7-oracle
+java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64
+java-8-oracle                  1081       /usr/lib/jvm/java-8-oracle
+
     ```
 
 ## Install Android Studio
