@@ -76,11 +76,10 @@ You have **two** options.
     ```
 
 #### (2) Installing with apt-get
-Provided by [Paolo Rotolo](http://paolorotolo.github.io/android-studio/)  
-*Student Developers should consult their supervisor before adding third-party repositories*
+Provided by https://mfonville.github.io/android-studio/  
 
     ```
-    sudo apt-add-repository ppa:paolorotolo/android-studio 
+    sudo apt-add-repository ppa:maarten-foneville/android-studio 
     sudo apt-get update
     sudo apt-get install android-studio
     ```
