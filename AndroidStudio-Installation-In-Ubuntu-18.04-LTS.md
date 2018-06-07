@@ -22,8 +22,8 @@ This is a working guide to get Android Studio up and runnning on Ubuntu. Android
     If the result contains these:
 
     ```
-java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64
-java-8-oracle                  1081       /usr/lib/jvm/java-8-oracle
+    java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64
+    java-8-oracle                  1081       /usr/lib/jvm/java-8-oracle
     ```
 
     you have what you need and you can skip to the next section. Else, continue to install Java
@@ -44,6 +44,7 @@ java-8-oracle                  1081       /usr/lib/jvm/java-8-oracle
     ```
 
 5.To set Oracle JDK8 as default, install the "oracle-java8-set-default" package.
+
     ```
     sudo apt install oracle-java8-set-default
     ```
@@ -57,8 +58,8 @@ java-8-oracle                  1081       /usr/lib/jvm/java-8-oracle
     and you should see at least:
 
     ```
-java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64
-java-8-oracle                  1081       /usr/lib/jvm/java-8-oracle
+    java-1.8.0-openjdk-amd64       1081       /usr/lib/jvm/java-1.8.0-openjdk-amd64
+    java-8-oracle                  1081       /usr/lib/jvm/java-8-oracle
 
     ```
 
